@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Journeyhub Tourism Agency</title>
+
+<style>
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= BACKGROUND ================= */
+body {
+    background: url("image5.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+}
+
+/* OVERLAY */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: -1;
+}
+
+/* ================= HERO ================= */
+.hero {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* VIDEO */
+.hero video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* DARK OVERLAY */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+/* NAV */
+nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+    background: rgba(0,0,0,0.4);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 6px 10px;
+    border-radius: 15px;
+}
+
+nav a:hover {
+    background: #00d4ff;
+    color: black;
+}
+
+/* ================= HERO TEXT ================= */
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    width: 90%;
+}
+
+.hero-text h1 {
+    font-size: 70px;
+    text-shadow: 0 0 20px #00d4ff;
+    animation: float 8s infinite linear;
+}
+
+.hero-text p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 70px 10%;
+}
+
+/* ================= WELCOME ================= */
+.welcome h2 {
+    font-size: 36px;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ================= INTRO ================= */
+.intro h3 {
+    font-size: 26px;
+    color: #ffd166;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* ================= LINK GRID ================= */
+.links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.links a {
+    text-align: center;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    background: #00d4ff;
+    color: black;
+}
+
+/* ================= BLOCKS ================= */
+.block {
+    display: flex;
+    gap: 25px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+.block img {
+    width: 45%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.block-text {
+    width: 55%;
+}
+
+.block-text h3 {
+    font-size: 24px;
+    color: #00d4ff;
+    margin-bottom: 10px;
+}
+
+.block-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* alternate layout */
+.block:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0,0,0,0.6);
+    margin-top: 50px;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+    .hero-text h1 {
+        font-size: 42px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .block {
+        flex-direction: column;
+    }
+
+    .block img,
+    .block-text {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+
+    <video autoplay muted loop playsinline>
+        <source src="travel.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <nav>
+        <a href="about.html">About</a>
+        <a href="culture.html">Culture</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="travel-tips.html">Travel Tips</a>
+        <a href="bookings.html">Bookings</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="hero-text">
+        <h1></h1>
+        <p>Discover Kenya’s Wild Beauty & Timeless Landscapes</p>
+    </div>
+
+</div>
+
+<!-- WELCOME -->
+<div class="section welcome">
+    <h2>Welcome to Journeyhub</h2>
+    <p>
+        Journeyhub is a premium travel and tourism agency dedicated to showcasing the unmatched beauty of Kenya and East Africa.
+        We specialize in creating immersive travel experiences that go beyond sightseeing — connecting travelers to wildlife,
+        culture, landscapes, and authentic African heritage. Every journey is carefully curated to blend adventure, relaxation,
+        and discovery into a meaningful experience that stays with you for a lifetime.
+    </p>
+</div>
+
+<!-- INTRO -->
+<div class="section intro">
+    <h3>Why Kenya is a World-Class Destination</h3>
+    <p>
+        Kenya stands as one of the most diverse tourism destinations in the world. It offers vast savannah plains where wildlife roams freely,
+        snow-capped mountain peaks, tropical coastal beaches, fertile highlands, and rich wetland ecosystems. Visitors can witness the Great Migration
+        in Maasai Mara, explore the crystal waters of the Indian Ocean, hike the scenic trails of Mount Kenya, or enjoy serene river landscapes filled
+        with unique bird species. Journeyhub ensures every traveler experiences these destinations in an unforgettable and meaningful way.
+    </p>
+</div>
+
+<!-- LINKS -->
+<div class="section">
+    <div class="links">
+        <a href="about.html">About</a>
+        <a href="culture.html">Culture</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="travel-tips.html">Travel Tips</a>
+        <a href="bookings.html">Bookings</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</div>
+
+<!-- DESTINATIONS -->
+<div class="section">
+
+    <div class="block">
+        <img src="image1.jpg">
+        <div class="block-text">
+            <h3>Wildlife Safaris</h3>
+            <p>
+                Explore the Maasai Mara and other national parks where nature thrives in its purest form.
+                Witness predators like lions and cheetahs, massive elephant herds, and the breathtaking Great Migration,
+                one of the world’s most spectacular natural events.
+            </p>
+        </div>
+    </div>
+
+    <div class="block">
+        <img src="image2.jpg">
+        <div class="block-text">
+            <h3>Coastal Beaches</h3>
+            <p>
+                Relax along Kenya’s Indian Ocean coastline, famous for white sandy beaches, coral reefs, and turquoise waters.
+                Destinations like Diani, Watamu, and Malindi offer diving, snorkeling, and cultural Swahili coastal experiences.
+            </p>
+        </div>
+    </div>
+
+    <div class="block">
+        <img src="image3.jpg">
+        <div class="block-text">
+            <h3>Mountains & Highlands</h3>
+            <p>
+                Mount Kenya offers dramatic landscapes, glaciers, and challenging hiking routes for adventure lovers.
+                The surrounding highlands feature tea plantations, fertile valleys, and breathtaking scenic views.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    Journeyhub Tourism Agency | Explore. Experience. Discover.
+</footer>
+
+</body>
+</html>
